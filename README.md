@@ -1,30 +1,42 @@
-# Exploratory Data Analysis (EDA) Project
+# Titanic Exploratory Data Analysis
 
-## Titanic Dataset Analysis
+> Explore patterns and relationships in passenger data using descriptive statistics and visualization.
 
-### Objective
-Analyze the Titanic dataset to uncover patterns, trends, and relationships using statistical summaries and visualizations.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### Tools Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+## Overview
 
-### Analysis Performed
-- Data loading
-- Missing value handling
-- Duplicate removal
-- Statistical summaries
-- Data visualization
-- Correlation analysis
-- Insight generation
+Explore patterns and relationships in passenger data using descriptive statistics and visualization. This learning-oriented project uses a Jupyter notebook to document the workflow and its outputs.
 
-### Files
-- EDA_Project.ipynb
-- Titanic-Dataset.csv
-- README.md
+## Workflow
 
-### Outcome
-Performed Exploratory Data Analysis to identify key trends and factors influencing passenger survival.
+1. Load and inspect the dataset.
+2. Handle missing values and duplicates.
+3. Generate descriptive statistics and exploratory plots.
+4. Examine correlations and summarize findings.
+
+## Repository contents
+
+| File | Purpose |
+| --- | --- |
+| [`EDA_Project.ipynb`](./EDA_Project.ipynb) | Notebook containing code and analysis |
+| [`Titanic-Dataset.csv`](./Titanic-Dataset.csv) | Input dataset |
+
+## Technology stack
+
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter.
+
+## Getting started
+
+```bash
+git clone https://github.com/Vamshi-Reddy-16/Exploratory-Data-Analysis.git
+cd Exploratory-Data-Analysis
+python -m pip install jupyter pandas numpy matplotlib seaborn
+python -m jupyter notebook EDA_Project.ipynb
+```
+
+Run the notebook cells in order from the repository directory. Refer to the notebook for exact preprocessing choices and results.
+
+## Author
+
+[Kotha Vamshidhar Reddy](https://github.com/Vamshi-Reddy-16) · CSE (AI & ML)
