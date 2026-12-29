@@ -40,3 +40,9 @@ Run the notebook cells in order from the repository directory. Refer to the note
 ## Author
 
 [Kotha Vamshidhar Reddy](https://github.com/Vamshi-Reddy-16) · CSE (AI & ML)
+
+## Reusable exploratory analysis utilities
+
+`csv_profile.profile_csv(path)` reports column missingness and unique nonempty values; `numeric_profile.numeric_profile(values)` separates invalid and missing observations and reports descriptive statistics; `categorical_profile.categorical_profile(values)` summarizes frequencies; `correlation.pearson_pairs(left, right)` reports complete-pair count and Pearson correlation (undefined results are `None`).
+
+Run `python -m unittest test_eda_extensions -v`. These are descriptive utilities, not causal inference, and the original notebook remains unchanged.
