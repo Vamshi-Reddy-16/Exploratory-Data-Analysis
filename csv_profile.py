@@ -5,7 +5,7 @@ def profile_csv(path):
     with open(path,encoding="utf-8-sig",newline="") as source:
         reader=csv.DictReader(source)
         fields=reader.fieldnames or []
-        if not fields or len(set(fields))!=len(fields):
+        if not fields or any(not field.strip() for field in fields) or len({f.strip() for f in fields})!=len(fields):
             raise ValueError("Require unique CSV column names")
         stats={key:{"missing":0,"values":set()} for key in fields}
         count=0

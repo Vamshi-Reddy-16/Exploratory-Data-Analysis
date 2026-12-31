@@ -14,6 +14,13 @@ class EDATests(unittest.TestCase):
             report=profile_csv(path)
             self.assertEqual(report["columns"][0]["missing_rate"],0.5)
             self.assertEqual(report["columns"][1]["unique_nonempty"],1)
+    def test_invalid_csv_headers_and_widths(self):
+        for content in ("a, a\n1,2\n", "a,\n1,2\n", "a,b\n1\n", "a,b\n1,2,3\n"):
+            with self.subTest(content=content), tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "bad.csv"
+                path.write_text(content, encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    profile_csv(path)
     def test_numeric(self):
         result=numeric_profile(["1","3","",None,"nan","bad"])
         self.assertEqual((result["count"],result["missing"],result["invalid"],result["mean"]),(2,2,2,2))
