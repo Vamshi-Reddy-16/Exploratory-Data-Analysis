@@ -46,3 +46,5 @@ Run the notebook cells in order from the repository directory. Refer to the note
 `csv_profile.profile_csv(path)` reports column missingness and unique nonempty values; `numeric_profile.numeric_profile(values)` separates invalid and missing observations and reports descriptive statistics; `categorical_profile.categorical_profile(values)` summarizes frequencies; `correlation.pearson_pairs(left, right)` reports complete-pair count and Pearson correlation (undefined results are `None`).
 
 Run `python -m unittest test_eda_extensions -v`. These are descriptive utilities, not causal inference, and the original notebook remains unchanged.
+
+Run `python titanic_profile.py > profile.json` for a dependency-free Titanic report combining completeness, numeric and categorical profiles and IQR outliers. Outlier indices are zero-based data-row positions; flags are exploratory, not automatic deletion rules.
